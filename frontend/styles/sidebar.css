@@ -1,0 +1,58 @@
+section[data-testid="stSidebar"]{
+    background:#ffffff;
+    border-right:1px solid #e2e8f0;
+}
+
+.sidebar-title{
+    text-align:center;
+    margin-top:10px;
+}
+
+.logo{
+    font-size:52px;
+}
+
+.app-name{
+    font-size:28px;
+    font-weight:700;
+    color:#2563eb;
+}
+
+.subtitle{
+    color:#64748b;
+    font-size:14px;
+}
+
+.profile{
+    margin-top:20px;
+    padding:16px;
+    border-radius:14px;
+    background:#f8fafc;
+    border:1px solid #e5e7eb;
+}
+
+.status-card{
+    margin-top:20px;
+    padding:16px;
+    border-radius:14px;
+    background:#eff6ff;
+    border:1px solid #bfdbfe;
+}
+
+.status{
+    display:flex;
+    justify-content:space-between;
+    padding:6px 0;
+}
+
+.online{
+    color:#22c55e;
+    font-weight:bold;
+}
+
+.footer{
+    margin-top:30px;
+    text-align:center;
+    color:#64748b;
+    font-size:13px;
+}

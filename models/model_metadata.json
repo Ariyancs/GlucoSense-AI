@@ -1,0 +1,10 @@
+{
+    "model_name": "Linear Regression",
+    "version": "2.0",
+    "trained_at": "2026-07-12 09:07:13",
+    "mae": 18.3672,
+    "rmse": 23.4153,
+    "r2": 0.4066,
+    "cv_score": 0.3657,
+    "dataset": "Pima Indians Diabetes"
+}
